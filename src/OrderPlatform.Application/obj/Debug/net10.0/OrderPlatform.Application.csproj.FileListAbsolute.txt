@@ -1,0 +1,15 @@
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\bin\Debug\net10.0\OrderPlatform.Application.deps.json
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\bin\Debug\net10.0\OrderPlatform.Application.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\bin\Debug\net10.0\OrderPlatform.Application.pdb
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\bin\Debug\net10.0\OrderPlatform.Domain.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\bin\Debug\net10.0\OrderPlatform.Domain.pdb
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\OrderPlatform.Application.csproj.AssemblyReference.cache
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\OrderPlatform.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\OrderPlatform.Application.AssemblyInfoInputs.cache
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\OrderPlatform.Application.AssemblyInfo.cs
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\OrderPlatform.Application.csproj.CoreCompileInputs.cache
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\OrderPla.4CB86678.Up2Date
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\OrderPlatform.Application.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\refint\OrderPlatform.Application.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\OrderPlatform.Application.pdb
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Application\obj\Debug\net10.0\ref\OrderPlatform.Application.dll

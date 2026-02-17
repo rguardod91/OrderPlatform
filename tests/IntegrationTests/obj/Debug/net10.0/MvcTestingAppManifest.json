@@ -1,0 +1,7 @@
+{
+  "OrderPlatform.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\GitHub\\Test\\OrderPlatform\\src\\OrderPlatform.API",
+  "OrderPlatform.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\GitHub\\Test\\OrderPlatform\\src\\OrderPlatform.Application",
+  "OrderPlatform.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\GitHub\\Test\\OrderPlatform\\src\\OrderPlatform.Domain",
+  "OrderPlatform.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\GitHub\\Test\\OrderPlatform\\src\\OrderPlatform.Infrastructure",
+  "OrderPlatform.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\GitHub\\Test\\OrderPlatform\\src\\OrderPlatform.Persistence"
+}

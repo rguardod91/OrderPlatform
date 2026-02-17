@@ -1,0 +1,55 @@
+version: '3.9'
+
+services:
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: order_sql
+    environment:
+      SA_PASSWORD: "SLCfIOCKvTiXtkY5vvB0"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+    networks:
+      - order-network
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: order_rabbit
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    networks:
+      - order-network
+
+  api:
+    build:
+      context: .
+      dockerfile: src/OrderPlatform.API/Dockerfile
+    container_name: order_api
+    depends_on:
+      - sqlserver
+      - rabbitmq
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=OrderDb;User=sa;Password=SLCfIOCKvTiXtkY5vvB0;TrustServerCertificate=True
+    ports:
+      - "5000:8080"
+    networks:
+      - order-network
+
+  worker:
+    build:
+      context: .
+      dockerfile: src/OrderPlatform.BackgroundWorkers/Dockerfile
+    container_name: order_worker
+    depends_on:
+      - sqlserver
+      - rabbitmq
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=OrderDb;User=sa;Password=SLCfIOCKvTiXtkY5vvB0;TrustServerCertificate=True
+    networks:
+      - order-network
+
+networks:
+  order-network:
+    driver: bridge

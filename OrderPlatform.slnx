@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OrderPlatform.API/OrderPlatform.API.csproj" />
+    <Project Path="src/OrderPlatform.Application/OrderPlatform.Application.csproj" />
+    <Project Path="src/OrderPlatform.BackgroundWorkers/OrderPlatform.BackgroundWorkers.csproj" />
+    <Project Path="src/OrderPlatform.Domain/OrderPlatform.Domain.csproj" />
+    <Project Path="src/OrderPlatform.Infrastructure/OrderPlatform.Infrastructure.csproj" />
+    <Project Path="src/OrderPlatform.Persistence/OrderPlatform.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IntegrationTests/IntegrationTests.csproj" />
+    <Project Path="tests/UnitTests/UnitTests.csproj" />
+  </Folder>
+</Solution>

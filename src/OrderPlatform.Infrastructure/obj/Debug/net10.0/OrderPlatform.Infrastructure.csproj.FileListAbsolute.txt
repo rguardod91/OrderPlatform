@@ -1,0 +1,17 @@
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\bin\Debug\net10.0\OrderPlatform.Infrastructure.deps.json
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\bin\Debug\net10.0\OrderPlatform.Infrastructure.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\bin\Debug\net10.0\OrderPlatform.Infrastructure.pdb
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\bin\Debug\net10.0\OrderPlatform.Application.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\bin\Debug\net10.0\OrderPlatform.Domain.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\bin\Debug\net10.0\OrderPlatform.Application.pdb
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\bin\Debug\net10.0\OrderPlatform.Domain.pdb
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\OrderPlatform.Infrastructure.csproj.AssemblyReference.cache
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\OrderPlatform.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\OrderPlatform.Infrastructure.AssemblyInfoInputs.cache
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\OrderPlatform.Infrastructure.AssemblyInfo.cs
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\OrderPlatform.Infrastructure.csproj.CoreCompileInputs.cache
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\OrderPla.F898DD12.Up2Date
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\OrderPlatform.Infrastructure.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\refint\OrderPlatform.Infrastructure.dll
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\OrderPlatform.Infrastructure.pdb
+C:\GitHub\Test\OrderPlatform\src\OrderPlatform.Infrastructure\obj\Debug\net10.0\ref\OrderPlatform.Infrastructure.dll
